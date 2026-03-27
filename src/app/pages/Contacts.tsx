@@ -36,7 +36,7 @@ export function Contacts() {
     {
       icon: MapPin,
       title: "Адрес",
-      content: "ул. Морская, 123\nТропический остров, 12345",
+      content: "ул. Русская, 1\nОстров Русский, г. Владивосток",
       link: "#",
     },
     {
@@ -224,29 +224,8 @@ export function Contacts() {
             >
               <div className="bg-white rounded-3xl shadow-xl overflow-hidden h-full">
                 <div className="h-full min-h-[500px] relative">
-                  <ImageWithFallback
-                    src="https://images.unsplash.com/photo-1596458162095-1daa37e973ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibHVlJTIwbGFnb29uJTIwdHJvcGljYWwlMjB3YXRlcnxlbnwxfHx8fDE3NzM5ODYwNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
-                    alt="Location"
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
-                    <div className="text-white">
-                      <h3 className="text-2xl font-bold mb-2">Найдите нас</h3>
-                      <p className="text-cyan-100">
-                        Райский уголок в самом сердце тропиков
-                      </p>
-                    </div>
-                  </div>
-                  {/* Map Pin */}
-                  <motion.div
-                    animate={{ y: [0, -10, 0] }}
-                    transition={{ duration: 2, repeat: Infinity }}
-                    className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
-                  >
-                    <div className="w-16 h-16 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-full flex items-center justify-center shadow-2xl">
-                      <MapPin className="w-8 h-8 text-white" />
-                    </div>
-                  </motion.div>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1544.210654357514!2d131.88464184496158!3d43.06075173824121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2sru!4v1774654704029!5m2!1sru!2sru" width="100%" height="100%" loading="lazy" >
+                  </iframe>
                 </div>
               </div>
             </motion.div>

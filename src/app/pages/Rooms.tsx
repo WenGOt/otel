@@ -172,7 +172,7 @@ export function Rooms() {
             className="text-center"
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Все номера включают
+              В наших номерах имеются
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mt-12">
               {[
